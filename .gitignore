@@ -1,0 +1,21 @@
+# Node modules
+node_modules/
+
+# Environment variables (DO NOT UPLOAD)
+.env
+*/.env
+*.env
+backend/.env
+frontend/.env
+
+# Build folders
+dist/
+frontend/dist/
+backend/dist/
+
+# Logs
+npm-debug.log
+
+# System files
+.DS_Store
+Thumbs.db
